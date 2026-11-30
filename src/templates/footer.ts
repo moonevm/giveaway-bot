@@ -7,7 +7,7 @@ export function footer(container: ContainerBuilder) {
         new MediaGalleryBuilder()
             .addItems([
                 new MediaGalleryItemBuilder()
-                    .setURL(images.EMBED_FOOTER)
+                    .setURL(images.EMBED_FOOTER_GIVEAWAY)
             ])
     )
 }
